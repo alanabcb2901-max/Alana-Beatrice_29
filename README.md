@@ -57,6 +57,12 @@ const dev = {
 
 ---
 
+### 🐍 Contribuições
+
+<div align="center">
+  <img src="https://raw.githubusercontent.com/SEU-USUARIO/SEU-USUARIO/output/github-contribution-grid-snake-dark.svg" alt="Animação da cobrinha comendo os commits" />
+</div>
+
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6B122C,50:3B0A18,100:2B1914&height=100&section=footer" width="100%" />
 </div>
