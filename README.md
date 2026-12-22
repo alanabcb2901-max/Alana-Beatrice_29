@@ -60,7 +60,7 @@ const dev = {
 ### 🐍 Contribuições
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/SEU-USUARIO/SEU-USUARIO/output/github-contribution-grid-snake-dark.svg" alt="Animação da cobrinha comendo os commits" />
+  <img src="https://raw.githubusercontent.com/Alana-Beatrice_29/Alana-Beatrice_29/output/github-contribution-grid-snake-dark.svg" alt="Animação da cobrinha" />
 </div>
 
 <div align="center">
